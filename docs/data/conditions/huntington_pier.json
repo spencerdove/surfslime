@@ -1,18 +1,18 @@
 {
   "spot_id": "huntington_pier",
-  "updated_at": "2026-12-01T09:13:40.453051+00:00",
-  "rating": "fair",
-  "rating_score": 57,
+  "updated_at": "2026-12-02T07:31:56.881692+00:00",
+  "rating": "poor",
+  "rating_score": 34,
   "current": {
-    "wave_height_ft": 3.2,
-    "swell_height_ft": 2.8,
-    "swell_period_s": 11.4,
-    "swell_direction_deg": 275,
-    "wind_speed_mph": 17.9,
-    "wind_direction_deg": 220,
+    "wave_height_ft": 7.3,
+    "swell_height_ft": 7.0,
+    "swell_period_s": 9.1,
+    "swell_direction_deg": 201,
+    "wind_speed_mph": 13.4,
+    "wind_direction_deg": 310,
     "wind_label": "onshore"
   },
   "buoy_id": "ndbc-46086",
-  "buoy_timestamp": "202026-12-01T08:30:00Z",
+  "buoy_timestamp": "202026-12-02T07:00:00Z",
   "forecast": []
 }

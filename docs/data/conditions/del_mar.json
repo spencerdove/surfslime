@@ -1,18 +1,18 @@
 {
   "spot_id": "del_mar",
-  "updated_at": "2026-12-01T09:14:55.164162+00:00",
-  "rating": "fair",
-  "rating_score": 53,
+  "updated_at": "2026-12-02T07:33:27.498284+00:00",
+  "rating": "poor",
+  "rating_score": 28,
   "current": {
-    "wave_height_ft": 7.6,
-    "swell_height_ft": 7.6,
-    "swell_period_s": 12.5,
-    "swell_direction_deg": 296,
+    "wave_height_ft": 9.4,
+    "swell_height_ft": 9.4,
+    "swell_period_s": 10.5,
+    "swell_direction_deg": 303,
     "wind_speed_mph": null,
     "wind_direction_deg": null,
     "wind_label": null
   },
   "buoy_id": "cdip-071",
-  "buoy_timestamp": "2026-12-01T08:30:00Z",
+  "buoy_timestamp": "2026-12-02T07:00:00Z",
   "forecast": []
 }
