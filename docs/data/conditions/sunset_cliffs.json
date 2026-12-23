@@ -1,18 +1,18 @@
 {
   "spot_id": "sunset_cliffs",
-  "updated_at": "2026-12-23T00:09:16.674323+00:00",
-  "rating": "fair",
-  "rating_score": 46,
+  "updated_at": "2026-12-23T08:17:47.210367+00:00",
+  "rating": "flat",
+  "rating_score": 0,
   "current": {
-    "wave_height_ft": 4.1,
-    "swell_height_ft": 4.1,
-    "swell_period_s": 8.3,
-    "swell_direction_deg": 282,
+    "wave_height_ft": null,
+    "swell_height_ft": null,
+    "swell_period_s": null,
+    "swell_direction_deg": null,
     "wind_speed_mph": null,
     "wind_direction_deg": null,
     "wind_label": null
   },
   "buoy_id": "cdip-201",
-  "buoy_timestamp": "2026-12-22T23:30:00Z",
+  "buoy_timestamp": null,
   "forecast": []
 }

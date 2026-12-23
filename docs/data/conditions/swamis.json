@@ -1,18 +1,18 @@
 {
   "spot_id": "swamis",
-  "updated_at": "2026-12-23T00:09:32.435752+00:00",
-  "rating": "fair",
-  "rating_score": 44,
+  "updated_at": "2026-12-23T08:18:05.046541+00:00",
+  "rating": "flat",
+  "rating_score": 0,
   "current": {
-    "wave_height_ft": 3.5,
-    "swell_height_ft": 3.5,
-    "swell_period_s": 10.5,
-    "swell_direction_deg": 275,
+    "wave_height_ft": null,
+    "swell_height_ft": null,
+    "swell_period_s": null,
+    "swell_direction_deg": null,
     "wind_speed_mph": null,
     "wind_direction_deg": null,
     "wind_label": null
   },
   "buoy_id": "cdip-045",
-  "buoy_timestamp": "2026-12-22T23:30:00Z",
+  "buoy_timestamp": null,
   "forecast": []
 }
